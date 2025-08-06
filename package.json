@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1",
+    "@tailwindcss/vite": "^4.1.11",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "morgan": "^1.10.0",
+    "tailwindcss": "^4.1.11",
+    "twilio": "^5.7.3"
+  },
+  "name": "venuekart",
+  "version": "1.0.0",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": " nodemon backend/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
